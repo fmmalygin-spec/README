@@ -1,4 +1,4 @@
-# README
+# README ![Python](https://img.shields.io/badge/Python-3.10-blue) ![Age](https://img.shields.io/badge/age-14-lightgrey)
 
 ### 👋 Привет! Меня зовут Фёдор
 
